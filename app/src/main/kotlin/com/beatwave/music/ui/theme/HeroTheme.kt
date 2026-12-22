@@ -1,4 +1,4 @@
-package com.beatwave.music.ui.theme
+package com.susan.music.ui.theme
 
 import androidx.compose.material3.LocalContentColor
 import androidx.compose.material3.MaterialTheme
