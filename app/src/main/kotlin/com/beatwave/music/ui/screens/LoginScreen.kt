@@ -3,7 +3,7 @@
  * Licensed under GPL-3.0 | See git history for contributors
  */
 
-package com.beatwave.music.ui.screens
+package com.susan.music.ui.screens
 
 import android.annotation.SuppressLint
 import android.webkit.CookieManager
